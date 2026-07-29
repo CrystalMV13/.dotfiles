@@ -29,6 +29,10 @@
     ~/.config/VSCodium/User/settings.json: vscodium/settings.json
     ~/.config/VSCodium/User/snippets: vscodium/snippets
     ~/.config/VSCodium/User/globalStorage/draivin.hsnips/hsnips: vscodium/hypersnips
+    ~/.config/VSCode/User/keybindings.json: vscodium/keybindings.json
+    ~/.config/VSCode/User/settings.json: vscodium/settings.json
+    ~/.config/VSCode/User/snippets: vscodium/snippets
+    ~/.config/VSCode/User/globalStorage/draivin.hsnips/hsnips: vscodium/hypersnips
     ~/.config/walker: walker
     ~/.config/wireplumber: wireplumber
     ~/.config/yt-dlp.conf: yt-dlp/yt-dlp.conf
