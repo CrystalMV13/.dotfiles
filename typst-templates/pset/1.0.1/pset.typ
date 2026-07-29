@@ -1,6 +1,6 @@
 //
 // PACKAGES
-// 
+//
 // https://github.com/Leedehai/typst-physics
 #import "@preview/physica:0.9.5": *
 
@@ -22,7 +22,7 @@
 
 //
 // SHORTCUTS
-// 
+//
 #let MY_NAME = "Crystal McArdle-Ventura"
 #let bound(expression, lo, hi) = $lr(#expression|)_#lo^#hi$
 #let eval(expression, evaluateat) = $lr(#expression|)_#evaluateat$
@@ -32,7 +32,7 @@
 #let mag(var) = $lr(||var||)$
 
 #let UNITS = (
-  Ohm: sym.Omega
+  Ohm: sym.Omega,
 )
 
 #let angle(..content) = $lr(#sym.chevron.l #content.pos().join(", ") #sym.chevron.r)$
@@ -65,7 +65,7 @@
 
 //
 // Automatic equality
-// 
+//
 // #let equals(expression) = {
 //   expression = #(expression)
 // }
@@ -108,7 +108,7 @@
 //
 #let mathcounter = rich-counter(
   identifier: "mathblocks",
-  inherited_levels: 0
+  inherited_levels: 0,
 )
 
 #let theorem = mathblock(
@@ -147,7 +147,7 @@
 
 //
 // SECTIONING
-// 
+//
 #let problem(number, pbreak: true) = {
   if pbreak {
     pagebreak(weak: true)
@@ -169,7 +169,7 @@
 
 //
 // ANNOTATIONS
-//  
+//
 #let annot = annot.with(pos: top, leader-connect: "elbow")
 #let mark = mark.with(color: blue)
 #let markhl = markhl.with(color: blue)
@@ -179,7 +179,7 @@
 // INIT ASSIGNMENT
 //
 #let assignment(author: "", assignment: "", course: "", instructor: "", body) = {
-  // 
+  //
   // DOC PROPS
   //
   if author == "" {
@@ -194,8 +194,6 @@
     align(center, it)
   }
 
-  
-
   set page(
     paper: "us-letter",
     numbering: "1",
@@ -203,10 +201,8 @@
     header: {
       grid(
         columns: (1fr, 1fr, 1fr),
-        rows: (auto),
-        [#set align(left); #course _ #instructor _],
-        [#set align(center); #assignment],
-        [#set align(right); *#author*],
+        rows: auto,
+        [#set align(left); #course _ #instructor _], [#set align(center); #assignment], [#set align(right); *#author*],
       )
       v(-.8em)
       line(length: 100%, stroke: .5pt)
@@ -223,7 +219,7 @@
   //
   fancy-units-configure(per-mode: "fraction")
   add-macros(
-    ..UNITS
+    ..UNITS,
   )
 
   // needed to show proofs not centered
@@ -231,11 +227,10 @@
 
   // show math.equation: set block(breakable: true)
   show heading.where(level: 1): set text(size: 1.25em)
-  show link: it => underline(text(fill: blue)[#it])  
+  show link: it => underline(text(fill: blue)[#it])
 
   // Main body.
   set enum(indent: 1em)
   set par(justify: true)
   body
-
 }
