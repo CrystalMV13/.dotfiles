@@ -154,3 +154,9 @@ hl.window_rule({
   },
   float = true,
 })
+
+hl.window_rule({
+  name = "float-matplotlib",
+  match = { class = "Matplotlib" },
+  float = true,
+})
