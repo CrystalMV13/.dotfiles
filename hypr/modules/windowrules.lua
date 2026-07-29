@@ -68,6 +68,7 @@ hl.window_rule({
     title = ".*Picture in picture.*",
   },
   float = true,
+  pin = true,
   keep_aspect_ratio = true,
 })
 
