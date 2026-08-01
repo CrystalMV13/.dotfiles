@@ -4,7 +4,7 @@
       create: true # create parent directories as needed in destination
       force: true # replace any existing configuration with my own
 
-- clean: ['~']
+- clean: [ '~' ]
 
 - link:
     ~/.bashrc: bash/rc.bash
@@ -39,4 +39,4 @@
     /usr/lib/systemd/system-sleep/rclone: scripts/rclone-sleep
 
 - shell:
-  - [git submodule update --init --recursive, Installing submodules]
+    - [ git submodule update --init --recursive, Installing submodules ]
