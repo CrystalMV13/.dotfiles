@@ -322,7 +322,7 @@
     "foreground": "#ff8df7",
   },
   "basedpyright.analysis.exclude": ["**/site-packages/astropy/units"],
-  "python.defaultInterpreterPath": "/home/crystal/.cache/uv/environments-v2/star-identification-eee193ae711e68c2/bin/python3",
+  "python.defaultInterpreterPath": "/home/crystal/.cache/uv/environments-v2/umap-swirl-flux-ratio-bbeb392b5c8a3cc4/bin/python3",
   "better-yaml.indentSeq": true,
   "[yaml]": {
     "editor.autoIndent": "advanced",
