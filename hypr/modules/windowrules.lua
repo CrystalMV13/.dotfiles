@@ -5,16 +5,16 @@
 -- Example windowrules that are useful
 
 hl.window_rule({
-  name  = "suppress-maximize-events",
-  match = {
+  name           = "suppress-maximize-events",
+  match          = {
     class = ".*",
   },
   suppress_event = "maximize",
 })
 
 hl.window_rule({
-  name  = "fix-xwayland-drags",
-  match = {
+  name     = "fix-xwayland-drags",
+  match    = {
     class = "^$",
     title = "^$",
     xwayland = true,
@@ -32,7 +32,7 @@ hl.window_rule({
   match = {
     class = "hyprland-run",
   },
-  move = { 20, "monitor_h-120" },
+  move  = { 20, "monitor_h-120" },
   float = true,
 })
 
@@ -103,7 +103,8 @@ hl.window_rule({
   name = "float-dolphin",
   match = {
     class = "org.kde.dolphin",
-    title = "negative:^(Properties.*|Copying.*|(File|Folder) Already Exists.*|View Display Style.*|Question.*|Moving.*|Paste Clipboard Content.*|Choose Application.*|Extracting Files .*|Compressing .*|Hide this File?.*|Delete Permanently.*|Progress Dialog.*|Deleting.*|Create New Folder.*|Edit Places Entry.*|Select Icon.*|Git Pull.*|Git Push.*)$"
+    title =
+    "negative:^(Properties.*|Copying.*|(File|Folder) Already Exists.*|View Display Style.*|Question.*|Moving.*|Paste Clipboard Content.*|Choose Application.*|Extracting Files .*|Compressing .*|Hide this File?.*|Delete Permanently.*|Progress Dialog.*|Deleting.*|Create New Folder.*|Edit Places Entry.*|Select Icon.*|Git Pull.*|Git Push.*)$"
   },
   float = true,
   size = "1200 950"
