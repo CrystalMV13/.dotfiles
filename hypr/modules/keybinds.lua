@@ -33,8 +33,8 @@ hl.bind("SUPER + TAB", hl.dsp.exec_cmd("qs ipc -c overview call overview toggle"
 -- hl.bind("SUPER + SHIFT + S", hl.dsp.window.move({ workspace = "special:magic" }))
 
 -- Zoom
-hl.bind("SUPER + mouse_down", hl.dsp.exec_cmd("pypr zoom ++0.4"))
-hl.bind("SUPER + mouse_up", hl.dsp.exec_cmd("pypr zoom --0.4"))
+hl.bind("SUPER + mouse_up", hl.dsp.exec_cmd("pypr zoom ++0.4"))
+hl.bind("SUPER + mouse_down", hl.dsp.exec_cmd("pypr zoom --0.4"))
 -- reduces delay to consume scroll events as binds. prevents scrolling during zoom
 hl.config({
   binds = {
