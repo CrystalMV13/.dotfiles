@@ -30,10 +30,12 @@
     ~/.config/VSCodium/User/settings.json: vscodium/settings.json
     ~/.config/VSCodium/User/snippets: vscodium/snippets
     ~/.config/VSCodium/User/globalStorage/draivin.hsnips/hsnips: vscodium/hypersnips
+    ~/.vscode-oss/argv.json: vscodium/argv.json
     ~/.config/VSCode/User/keybindings.json: vscodium/keybindings.json
     ~/.config/VSCode/User/settings.json: vscodium/settings.json
     ~/.config/VSCode/User/snippets: vscodium/snippets
     ~/.config/VSCode/User/globalStorage/draivin.hsnips/hsnips: vscodium/hypersnips
+    ~/.vscode/argv.json: vscodium/argv.json
     ~/.config/walker: walker
     ~/.config/wireplumber: wireplumber
     ~/.config/yt-dlp.conf: yt-dlp/yt-dlp.conf
