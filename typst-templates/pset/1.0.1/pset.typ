@@ -2,13 +2,13 @@
 // PACKAGES
 //
 // https://github.com/Leedehai/typst-physics
-#import "@preview/physica:0.9.5": *
+#import "@preview/physica:0.9.8": *
 
 // https://github.com/janekfleper/typst-fancy-units
 #import "@preview/fancy-units:0.1.1": *
 
 // https://github.com/ryuryu-ymj/mannot
-#import "@preview/mannot:0.3.0": *
+#import "@preview/mannot:0.4.0": *
 
 // https://github.com/cetz-package/cetz
 #import "@preview/cetz:0.4.2"
@@ -30,6 +30,8 @@
 #let vv(var) = $bold(upright(arrow(var)))$
 #let ddot(var) = $dot.double(var)$
 #let mag(var) = $lr(||var||)$
+#let fourvec = markuw
+#let tgrad(..args) = tensor($partial$, ..args)
 
 #let UNITS = (
   Ohm: sym.Omega,
@@ -199,12 +201,11 @@
     numbering: "1",
     number-align: center + bottom,
     header: {
-      grid(
-        columns: (1fr, 1fr, 1fr),
-        rows: auto,
-        [#set align(left); #course _ #instructor _], [#set align(center); #assignment], [#set align(right); *#author*],
-      )
-      v(-.8em)
+      box(width: 100%)[
+        #place(left)[#course _ #instructor _]
+        #place(center)[#assignment]
+        #place(right)[*#author*]
+      ]
       line(length: 100%, stroke: .5pt)
     },
     footer: context {
