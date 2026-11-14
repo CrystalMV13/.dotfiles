@@ -6,7 +6,7 @@ require("common.programs")
 hl.bind("SUPER + CTRL + SHIFT + X", hl.dsp.exec_cmd("shutdown now"))
 hl.bind("SUPER + CTRL + SHIFT + R", hl.dsp.exec_cmd("shutdown -r now"))
 
-hl.bind("SUPER + SUPER_L", hl.dsp.exec_cmd(menu))
+hl.bind("SUPER + SUPER_L", hl.dsp.exec_cmd(menu), { release = true })
 
 -- Example binds, see https://wiki.hypr.land/Configuring/Binds/ for more
 hl.bind("SUPER + L", hl.dsp.exec_cmd(lockscreen))
