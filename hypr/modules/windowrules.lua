@@ -104,7 +104,7 @@ hl.window_rule({
   match = {
     class = "org.kde.dolphin",
     title =
-    "negative:^(Properties.*|Copying.*|(File|Folder) Already Exists.*|View Display Style.*|Question.*|Moving.*|Paste Clipboard Content.*|Choose Application.*|Extracting Files .*|Compressing .*|Hide this File?.*|Delete Permanently.*|Progress Dialog.*|Deleting.*|Create New Folder.*|Edit Places Entry.*|Select Icon.*|Git Pull.*|Git Push.*)$"
+    "negative:^(Properties for .*|Copying|(File |Folder |)Already Exists(as Folder|as File|)|View Display Style|Question|Moving.*|Paste Clipboard Content|Choose Application.*|Extracting Files.*|Compressing|Hide this File?|Delete Permanently|Progress Dialog|Deleting|Create New (File|Folder)|Edit Places Entry|Select Icon|Git (Pull|Push)|Information|Rename Items|Creating directory) — Dolphin$"
   },
   float = true,
   size = "1200 950"
@@ -160,5 +160,17 @@ hl.window_rule({
 hl.window_rule({
   name = "float-matplotlib",
   match = { class = "Matplotlib" },
+  float = true,
+})
+
+hl.window_rule({
+  name = "float-prism-launcher-windows",
+  match = { class = "org.prismlauncher.PrismLauncher", title="negative:^(Prism Launcher *.*.*)$" },
+  float = true,
+})
+
+hl.window_rule({
+  name = "float-zotero-citer",
+  match = { class = "Zotero", title = "Citation Dialog" },
   float = true,
 })
