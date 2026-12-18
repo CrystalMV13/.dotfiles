@@ -1,9 +1,9 @@
-[KDE]
-ShowDeleteCommand=false
-
 [General]
 TerminalApplication=kitty
 TerminalService=kitty.desktop
+
+[KDE]
+ShowDeleteCommand=false
 
 [KFileDialog Settings]
 Allow Expansion=false
@@ -21,6 +21,9 @@ Sort hidden files last=false
 Sort reversed=false
 Speedbar Width=140
 View Style=DetailTree
+
+[KShortcutsDialog Settings]
+Dialog Size=600,481
 
 [PreviewSettings]
 EnableRemoteFolderThumbnail=false
