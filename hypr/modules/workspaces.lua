@@ -20,12 +20,6 @@ hl.on("hyprland.start", function()
 end)
 hl.bind("ALT + T", hl.dsp.workspace.toggle_special("terminal"))
 
--- Thunderbird workspace
-hl.on("hyprland.start", function()
-  hl.exec_cmd("thunderbird", { workspace = "special:thunderbird silent" })
-end)
-hl.bind("ALT + B", hl.dsp.workspace.toggle_special("thunderbird"))
-
 -- Music workspace
 hl.window_rule({
   name = "music-workspace",
@@ -45,6 +39,14 @@ hl.on("hyprland.start", function()
   hl.exec_cmd("obsidian", { workspace = "special:obsidian silent" })
 end)
 hl.bind("ALT + N", hl.dsp.workspace.toggle_special("obsidian"))
+
+-- Thunderbird workspace
+hl.on("hyprland.start", function()
+  -- Hack to get Thunderbird to wait for ProtonMail Bridge before starting
+  -- otherwise Thunderbird throws message that it can't connect to my protonnmail
+  hl.exec_cmd("sleep 5; thunderbird", { workspace = "special:thunderbird silent" })
+end)
+hl.bind("ALT + B", hl.dsp.workspace.toggle_special("thunderbird"))
 
 hl.config({
   misc = {
