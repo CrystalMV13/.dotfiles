@@ -19,6 +19,7 @@
     ~/.config/kdeglobals: kde/kdeglobals
     ~/.config/kitty: kitty
     ~/.config/texmf/tex/latex/local: latex-styles
+    ~/.config/nixpkgs: nixpkgs
     ~/.config/pip: pip
     ~/.config/pipewire: pipewire
     ~/.config/pypr: pypr
