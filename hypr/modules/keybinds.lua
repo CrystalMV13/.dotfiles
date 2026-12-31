@@ -15,10 +15,12 @@ hl.bind("SUPER + T", hl.dsp.exec_cmd(terminal))
 hl.bind("SUPER + Q", hl.dsp.window.close())
 hl.bind("SUPER + SHIFT + Q", hl.dsp.window.kill())
 hl.bind("SUPER + F", hl.dsp.exec_cmd(fileManager))
-hl.bind("SUPER + I", hl.dsp.exec_cmd(editor .. " ~/.dotfiles"))
 hl.bind("SUPER + A", hl.dsp.window.float())
 hl.bind("SUPER + P", hl.dsp.window.pin())
 hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd(screenshot))
+
+hl.bind("SUPER + I", hl.dsp.exec_cmd(editor .. " ~/.dotfiles"))
+hl.bind("SUPER + SHIFT + I", hl.dsp.exec_cmd(editor .. " ~/.nixos"))
 
 -- Move focus with SUPER + arrow keys
 hl.bind("SUPER + left", hl.dsp.focus({ direction = "left" }))
