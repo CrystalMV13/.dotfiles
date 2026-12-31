@@ -46,6 +46,15 @@ hl.window_rule({
 })
 
 hl.window_rule({
+  name  = "make-bitwarden-float",
+  match = {
+    class = "bitwarden",
+  },
+  float = true,
+  size = "1000 500",
+})
+
+hl.window_rule({
   name  = "make-dialogs-float",
   match = {
     title = "^$",
